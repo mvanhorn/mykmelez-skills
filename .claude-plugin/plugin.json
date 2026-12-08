@@ -1,0 +1,14 @@
+{
+  "name": "mykmelez",
+  "version": "0.1.0",
+  "description": "Reusable coding-agent skills by Myk Melez.",
+  "author": {
+    "name": "Myk Melez",
+    "url": "https://github.com/mykmelez"
+  },
+  "homepage": "https://github.com/mykmelez/skills",
+  "repository": "https://github.com/mykmelez/skills",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "skills": "./skills/"
+}

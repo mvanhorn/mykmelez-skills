@@ -1,0 +1,6 @@
+interface:
+  display_name: "Tackle"
+  short_description: "Take any ticket, link, or task context end-to-end to a merge-ready PR"
+  default_prompt: "Use $tackle to pick up and resolve "
+policy:
+  allow_implicit_invocation: false

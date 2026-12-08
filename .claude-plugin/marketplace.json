@@ -1,0 +1,17 @@
+{
+  "name": "mykmelez",
+  "owner": {
+    "name": "Myk Melez",
+    "url": "https://github.com/mykmelez"
+  },
+  "metadata": {
+    "description": "Coding-agent skills by Myk Melez"
+  },
+  "plugins": [
+    {
+      "name": "mykmelez",
+      "description": "Reusable coding-agent skills by Myk Melez.",
+      "source": "./"
+    }
+  ]
+}

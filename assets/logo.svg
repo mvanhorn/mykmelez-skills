@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#141820"/>
+  <!-- Exact isometric 3-cube lattice with uniform #141820 channels -->
+  <!-- Bottom-left cube -->
+  <g transform="translate(336, 426)">
+    <polygon points="0,-16 184,90 184,296 0,402 -184,296 -184,90" fill="#141820"/>
+    <polygon points="0,0 168,97 0,194 -168,97" fill="#FBBF24"/>
+    <polygon points="-168,97 0,194 0,388 -168,291" fill="#F59E0B"/>
+    <polygon points="168,97 0,194 0,388 168,291" fill="#D97706"/>
+  </g>
+  <!-- Bottom-right cube -->
+  <g transform="translate(688, 426)">
+    <polygon points="0,-16 184,90 184,296 0,402 -184,296 -184,90" fill="#141820"/>
+    <polygon points="0,0 168,97 0,194 -168,97" fill="#60A5FA"/>
+    <polygon points="-168,97 0,194 0,388 -168,291" fill="#3B82F6"/>
+    <polygon points="168,97 0,194 0,388 168,291" fill="#2563EB"/>
+  </g>
+  <!-- Top cube -->
+  <g transform="translate(512, 210)">
+    <polygon points="0,-18 184,88 184,299 0,405 -184,299 -184,88" fill="#141820"/>
+    <polygon points="0,0 168,97 0,194 -168,97" fill="#F8FAFC"/>
+    <polygon points="-168,97 0,194 0,388 -168,291" fill="#CBD5E1"/>
+    <polygon points="168,97 0,194 0,388 168,291" fill="#94A3B8"/>
+  </g>
+</svg>

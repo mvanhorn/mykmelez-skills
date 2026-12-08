@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-Model Consultation & Review"
+  short_description: "Consult peer coding-agent CLIs on designs, bugs, or code"
+  default_prompt: "Use $cross-review to get an independent perspective from peer frontier models."
